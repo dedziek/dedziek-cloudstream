@@ -5,8 +5,8 @@
       "Phisher98"
     ],
     "description": "Obejrzyj.to - Polski serwis z darmowymi filmami i serialami online",
-    "fileHash": "sha256-dd006beae84cf3d03ae19ee175bc4609629c6cad623f383e59ed24357bb0e9ba",
-    "fileSize": 187502,
+    "fileHash": "sha256-2781ddf3d199aa8e52a1b045948eb84bb39267fd41563db29e98e32ec916e2fd",
+    "fileSize": 199301,
     "iconUrl": "https://www.obejrzyj.to/favicon/icon-512x512.png",
     "internalName": "ObejrzyjTo",
     "language": "pl",
@@ -17,7 +17,7 @@
       "Movie",
       "TvSeries"
     ],
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/c960999e0b73c0b5e66abe616f5538e8dc97f1d8/ObejrzyjTo.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/93098808e71099389b71fde57774126b506e2d0d/ObejrzyjTo.cs3",
     "version": 3
   }
 ]
